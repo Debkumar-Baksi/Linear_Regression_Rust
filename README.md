@@ -36,7 +36,6 @@ area,price
 3061.9787963399176,992.3542348566266
 ```
 
-
 Place `housing.csv` in the project root folder (`Linear_Regression`).
 
 ## Rust Code
@@ -49,15 +48,13 @@ cd linreg_rust
 cargo run
 ```
 
-
 After running, a file named `model.json` will be created inside `linreg_rust`:
-```
+```json
 {
 "slope": <value>,
 "intercept": <value>
 }
 ```
-
 
 ## Python Prediction Script
 
@@ -68,15 +65,14 @@ Run:
 python predict.py
 ```
 
-
 Example usage:
-
 ```
 Enter area to predict price for: 1810.8904159657686
 Predicted price: 592.7444825966379
 Original price: 601.8110241841596
 ```
 
+For more details on how the codebase operates, see [docs/GUIDE.md](docs/GUIDE.md).
 
 ## How It Works
 
