@@ -7,9 +7,11 @@ with open("linreg_rust/model.json", "r") as f:
 slope = model["slope"]
 intercept = model["intercept"]
 
+
 def predict(area):
     """Predict price using linear regression model."""
     return slope * area + intercept
+
 
 # ---- TESTING ----
 
